@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CalTrack">
+  <rect width="64" height="64" rx="14" fill="#1D9E75"/>
+  <path d="M12 30h40a20 20 0 0 1-40 0z" fill="#fff"/>
+  <circle cx="24" cy="24" r="6" fill="#F5A623"/>
+  <circle cx="34" cy="21" r="5" fill="#E24B4A"/>
+  <path d="M40 26c0-6 4-10 10-10 0 6-4 10-10 10z" fill="#BFF0DC"/>
+</svg>
