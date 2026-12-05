@@ -1,0 +1,240 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalTrack · Simple calorie and weight tracking</title>
+  <meta name="description" content="Describe a meal or snap a photo, and CalTrack estimates calories and macros in seconds. Track your weight, see your week, and keep it simple.">
+  <meta property="og:title" content="CalTrack · Simple calorie and weight tracking">
+  <meta property="og:description" content="Describe a meal or snap a photo, and CalTrack estimates calories and macros in seconds.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1D9E75">
+  <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.svg' | relative_url }}" alt="">CalTrack</a>
+      <nav class="nav">
+        <a href="#features" class="hide-sm">Features</a>
+        <a href="#privacy" class="hide-sm">Privacy</a>
+        <a href="{{ '/support/' | relative_url }}">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Calorie &amp; weight tracking for iPhone</span>
+          <h1>Calorie tracking without the busywork.</h1>
+          <p class="lead">Describe what you ate or snap a photo. CalTrack estimates the calories and macros in seconds, so logging takes a moment instead of a search through a food database.</p>
+          <div class="buttons">
+            <!-- Replace with your public TestFlight link, and later the App Store link. -->
+            <a class="btn btn-primary" href="https://testflight.apple.com/join/REPLACE_ME">Join the beta</a>
+            <a class="btn btn-secondary" href="#features">See how it works</a>
+          </div>
+          <p class="note">Free on TestFlight while in beta. Coming to the App Store.</p>
+        </div>
+        <div class="phone" aria-label="CalTrack's Today screen">
+          <div class="screen-title">Today</div>
+          <div class="ring"><div class="ring-inner"><div><strong>640</strong><span>remaining</span></div></div></div>
+          <div class="mini-row"><b>Oatmeal with berries</b><span class="cal">310 cal</span></div>
+          <div class="mini-row"><b>Chicken burrito bowl</b><span class="cal">720 cal</span></div>
+          <div class="mini-row"><b>Latte</b><span class="cal">190 cal</span></div>
+          <div class="mini-row"><b>Apple</b><span class="cal">95 cal</span></div>
+          <div class="phone-buttons"><div class="weigh" aria-label="Log weight">⚖︎</div><div class="add">+ Add food</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Log anything -->
+    <section class="alt" id="features">
+      <div class="wrap">
+        <div class="split">
+          <div class="copy">
+            <span class="eyebrow">Log anything</span>
+            <h2>Say what you ate. Or just show it.</h2>
+            <p class="muted">Type it the way you'd say it, add a photo, or both. A photo can be the meal itself, a restaurant menu, a recipe or a nutrition label. CalTrack breaks it into items, with calories and macros for each.</p>
+            <ul class="checks">
+              <li>Mention portions and ingredients for a closer estimate</li>
+              <li>"The pad thai from this menu" or "one of four servings of this recipe" just works</li>
+              <li>Every number is editable, and you can always type your own</li>
+            </ul>
+            <div class="chips"><span>🍽️ Meals</span><span>📋 Menus</span><span>📖 Recipes</span><span>🏷️ Nutrition labels</span></div>
+          </div>
+          <div class="card estimate" aria-label="An example calorie estimate">
+            <div class="query">2 scrambled eggs in butter, a slice of sourdough and a black coffee</div>
+            <div class="item"><div>Scrambled eggs<small>2 large, with 1 tsp butter</small></div><span class="cal">215 cal</span></div>
+            <div class="item"><div>Sourdough toast<small>1 slice</small></div><span class="cal">120 cal</span></div>
+            <div class="item"><div>Black coffee<small>12 oz</small></div><span class="cal">5 cal</span></div>
+            <div class="total"><span>Total</span><span>340 cal</span></div>
+            <div class="macros"><span>Protein 17g</span><span>Carbs 23g</span><span>Fat 19g</span><span>Sodium 520mg</span></div>
+            <div class="conf">✓ High confidence</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature grid -->
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Everything you need, nothing you don't</span>
+          <h2>Simple on purpose.</h2>
+          <p>No food database to scroll and no barcode scanning, just the few things that help you stay on track.</p>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+            <h3>Instant estimates</h3>
+            <p>Calories for every item in a meal, from a description, a photo, or both.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <h3>Macros included</h3>
+            <p>Protein, carbs, fat and sodium with every estimate, against daily goals made for you. Add or adjust them yourself anytime.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+            <h3>History at a glance</h3>
+            <p>A calendar with a dot for every day you logged: green on target, red over. Tap any day to review or fix it.</p>
+          </div>
+          <div class="card">
+            <div class="icon purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg></div>
+            <h3>Weight that makes sense</h3>
+            <p>Log your weight in a tap and see it charted alongside your calories, so you can see how they relate.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a2 2 0 0 1 2 2v14H7V6a2 2 0 0 1 2-2z"/><path d="M10 9h4M10 13h4M10 17h2"/></svg></div>
+            <h3>A weekly summary</h3>
+            <p>Every week, a plain-English recap: your averages, what you ate most, and how much came from whole foods.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+            <h3>Gentle reminders</h3>
+            <p>An evening check-in, or a morning weigh-in plus a meals reminder. Skipped on days you've already logged.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- History + summary -->
+    <section class="alt">
+      <div class="wrap">
+        <div class="split reverse">
+          <div class="copy">
+            <span class="eyebrow">See the whole picture</span>
+            <h2>Your month in one glance.</h2>
+            <p class="muted">The History calendar shows which days you logged and how they went. Tap a day to see every meal and that day's weight. Forgot something? Add it right there.</p>
+            <ul class="checks">
+              <li>Edit, move or delete any entry, on any day</li>
+              <li>Fix a weigh-in, and the chart updates too</li>
+              <li>A year of history is a few taps away, not a long scroll</li>
+            </ul>
+          </div>
+          <div class="card calendar" aria-label="An example History calendar">
+            <div class="month"><span>‹</span>December 2026<span>›</span></div>
+            <div class="cal-grid">
+              <div class="dow">S</div><div class="dow">M</div><div class="dow">T</div><div class="dow">W</div><div class="dow">T</div><div class="dow">F</div><div class="dow">S</div>
+              <div></div><div></div>
+              <div class="d ok">1</div><div class="d ok">2</div><div class="d over">3</div><div class="d ok">4</div><div class="d ok">5</div>
+              <div class="d over">6</div><div class="d ok">7</div><div class="d ok">8</div><div class="d sel">9</div><div class="d future">10</div><div class="d future">11</div><div class="d future">12</div>
+            </div>
+            <div class="daylog">
+              <div class="daylog-head"><div><b>Wednesday, December 9</b><small>1,840 cal total · 4 items</small></div><span class="weight-pill">⚖︎ 178.4 lbs</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="copy">
+            <span class="eyebrow">Weekly summary</span>
+            <h2>Know how your week really went.</h2>
+            <p class="muted">At the end of each week (Sunday evening, or whenever you choose), CalTrack writes a short, honest recap of your week. No guilt trips, just patterns worth knowing.</p>
+            <ul class="checks">
+              <li>Average calories against your goal, day by day</li>
+              <li>What you ate most, and how much came from whole versus processed foods</li>
+              <li>Macro patterns, like protein running low</li>
+            </ul>
+          </div>
+          <div class="card summary" aria-label="An example weekly summary">
+            <h3>Weekly Summary</h3>
+            <p class="muted" style="margin:0">Dec 1 – Dec 7 · 1,920 cal average</p>
+            <div class="bars" aria-hidden="true">
+              <div style="height:62%"></div><div style="height:58%"></div><div class="over" style="height:88%"></div><div style="height:60%"></div><div style="height:55%"></div><div class="over" style="height:92%"></div><div style="height:64%"></div>
+            </div>
+            <div class="bar-labels" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+            <div class="quality">
+              <b>~72% of calories from whole foods</b>
+              <div class="track"><div class="fill"></div></div>
+              <span class="muted" style="font-size:.92rem">Mostly home-cooked meals; weekends leaned on takeout.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Made for real life</span>
+          <h2>However you eat, it fits.</h2>
+        </div>
+        <div class="uses">
+          <div class="card"><h3>🎯 Losing weight steadily</h3><p>Get a daily calorie goal based on your body and activity, log in seconds, and watch the weight trend follow.</p></div>
+          <div class="card"><h3>💪 Hitting a protein goal</h3><p>See protein, carbs, fat and sodium for the day at a glance, and fill gaps before dinner.</p></div>
+          <div class="card"><h3>🍜 Eating out</h3><p>Snap the menu and say what you ordered. No guessing which database entry is closest.</p></div>
+          <div class="card"><h3>🍳 Cooking at home</h3><p>Photograph the recipe, say how much you had, and CalTrack does the math for one serving.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="privacy-band" id="privacy">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Private by default</span>
+          <h2>Your data stays yours.</h2>
+          <p style="color:#E6F7F1">No ads, no tracking, and nothing sold. Ever.</p>
+        </div>
+        <div class="grid">
+          <div class="card"><h3>📱 On your iPhone</h3><p>Your logs live on your phone. An account is optional, only for backup and sync.</p></div>
+          <div class="card"><h3>✋ AI only with your OK</h3><p>Estimates and summaries use AI only after you allow it, and only send what's needed for the answer.</p></div>
+          <div class="card"><h3>🗑️ Delete anytime</h3><p>Remove your account and everything backed up to it in one tap. Read the <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap">
+        <h2>Start tracking in under a minute.</h2>
+        <p class="muted">Set your goal, log your first meal, and let CalTrack handle the math.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://testflight.apple.com/join/REPLACE_ME">Join the beta</a>
+          <a class="btn btn-secondary" href="{{ '/support/' | relative_url }}">Questions? Get support</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© {{ site.time | date: "%Y" }} CalTrack</span>
+      <nav>
+        <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+        <a href="{{ '/support/' | relative_url }}">Support</a>
+      </nav>
+      <p class="disclaimer">Calorie and macro numbers are AI-generated estimates, and summaries are general information, not medical advice.</p>
+    </div>
+  </footer>
+</body>
+</html>

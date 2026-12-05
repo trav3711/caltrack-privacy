@@ -1,3 +1,10 @@
+---
+layout: page
+title: Privacy Policy
+permalink: /privacy/
+description: What CalTrack collects, where it goes, and how to delete it.
+---
+
 # CalTrack Privacy Policy
 
 *Effective 11/22/2026*

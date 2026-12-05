@@ -1,0 +1,5 @@
+title: CalTrack
+description: Simple calorie and weight tracking for iPhone.
+markdown: kramdown
+exclude:
+  - README.md
