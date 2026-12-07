@@ -13,6 +13,22 @@ If you're testing a beta, you can also send feedback straight from the app: take
 
 ## Common questions
 
+### What's the difference between Free and CalTrack Pro?
+
+Free includes 4 AI calorie estimates a day, unlimited manual logging, weight tracking, History, weekly calorie stats and reminders. **CalTrack Pro** ($4.99 a month or $29.99 a year) adds unlimited AI estimates, macros (protein, carbs, fat and sodium, with daily goals) and the written weekly summary. Prices may vary by country; the App Store shows yours before you buy.
+
+### Is there a free trial?
+
+Yes. The yearly plan starts with a 1-week free trial. You won't be charged if you cancel at least 24 hours before it ends.
+
+### How do I cancel or change my subscription?
+
+In CalTrack, go to **Settings → CalTrack Pro → Manage Subscription**, or open the iPhone **Settings** app, tap your name, then **Subscriptions**. Subscriptions are managed by Apple, and Pro stays on until the end of the period you've paid for.
+
+### I subscribed but CalTrack still shows the free version.
+
+Go to **Settings → CalTrack Pro** and tap **Restore Purchases**, signed in with the Apple ID you subscribed with. This also turns Pro on for a new phone. For refunds, use Apple's [Report a Problem](https://reportaproblem.apple.com) page.
+
 ### How accurate are the calorie estimates?
 
 They're estimates. CalTrack uses AI to work out calories and macros from what you describe or photograph, and it's most accurate when you include portion sizes and ingredients ("2 eggs scrambled in butter, 1 slice of sourdough"). For packaged food, a photo of the nutrition label works best. You can always correct the numbers before saving.
