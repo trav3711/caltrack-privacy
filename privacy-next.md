@@ -1,6 +1,6 @@
 ---
 # Not published yet: Jekyll skips files with `published: false`.
-# When the app version with AI permission and manual macros is released, replace privacy.md's
+# When version 1.5 (AI permission, manual macros and CalTrack Pro) is released, replace privacy.md's
 # body with this one (keep privacy.md's front matter), fill in the Effective date and delete this file.
 published: false
 ---
@@ -18,6 +18,7 @@ CalTrack is a calorie and weight tracker for iPhone. This policy explains what i
 - An account is optional. If you sign in with Apple, your food and weight logs are backed up to CalTrack's server so they sync across your devices.
 - There are no ads, no analytics or tracking SDKs, and your data is never sold.
 - You can delete your account and everything backed up to it from Settings at any time.
+- CalTrack Pro is billed by Apple. CalTrack never sees your payment details; its server only checks with Apple whether your subscription is active.
 
 ## Information stored on your iPhone
 
@@ -56,19 +57,25 @@ You can use CalTrack without an account. If you choose **Sign in with Apple** in
 
 This data is stored with Cloudflare, which hosts CalTrack's server and database.
 
+## CalTrack Pro subscriptions
+
+CalTrack Pro is bought and billed through Apple's App Store. Apple handles your payment details, and CalTrack never receives them.
+
+So that Pro features can't be unlocked without a subscription, the app sends your subscription's transaction record (provided by Apple) to CalTrack's server with AI requests. The server checks it with **Apple's App Store Server API** and keeps a short record of the result: the subscription's original transaction ID, which plan it is, whether it's active, and when the current period ends. This lets the server avoid asking Apple on every request. The record isn't linked to your name, email or CalTrack account. While you're subscribed, the daily count of AI requests described under Technical information is kept for your subscription instead of your device.
+
 ## Reminders and notifications
 
 Reminders are optional and are scheduled on your iPhone. CalTrack does not use a server to send them.
 
 ## Technical information
 
-To protect the service from abuse, CalTrack limits how many calorie estimates and weekly summaries can be requested per day. For this, the server keeps a daily count for your device's IP address and for a random identifier the app sends (Apple's "identifier for vendor", which isn't linked to your name or Apple account and changes if you delete and reinstall the app). These counts are deleted after about two days and aren't linked to your logs or your account. The server also uses your IP address to limit requests per minute. Like most web services, Cloudflare may keep standard technical logs for security and reliability.
+To protect the service from abuse, and for the free version's 4 AI estimates a day, CalTrack limits how many calorie estimates and weekly summaries can be requested per day. For this, the server keeps a daily count for your device's IP address and for a random identifier the app sends (Apple's "identifier for vendor", which isn't linked to your name or Apple account and changes if you delete and reinstall the app). These counts are deleted after about two days and aren't linked to your logs or your account. The server also uses your IP address to limit requests per minute. Like most web services, Cloudflare may keep standard technical logs for security and reliability.
 
 ## Who we share information with
 
 - **Anthropic**, only for calorie estimates and weekly summaries, only after you allow it, and only as described above.
 - **Cloudflare**, which hosts CalTrack's server and stores account data.
-- **Apple**, when you use Sign in with Apple, TestFlight or the App Store, under Apple's own privacy policy.
+- **Apple**, when you use Sign in with Apple, TestFlight or the App Store, and to check CalTrack Pro subscriptions, under Apple's own privacy policy.
 
 We do not sell your information or share it for advertising.
 
