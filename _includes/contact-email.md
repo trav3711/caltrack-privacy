@@ -1,0 +1,1 @@
+{% if site.contact_email != "" %}[{{ site.contact_email }}](mailto:{{ site.contact_email }}){% else %}us (support address coming soon){% endif %}

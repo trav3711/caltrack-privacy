@@ -9,7 +9,7 @@ description: What CalTrack collects, where it goes, and how to delete it.
 
 *Effective 11/22/2026*
 
-CalTrack is a calorie and weight tracker for iPhone. This policy explains what information the app uses, where it goes, and how you can delete it. If you have questions, contact trav.cwelch@gmail.com.
+CalTrack is a calorie and weight tracker for iPhone. This policy explains what information the app uses, where it goes, and how you can delete it. If you have questions, contact {% include contact-email.md %}.
 
 ## The short version
 
@@ -70,7 +70,7 @@ We do not sell your information or share it for advertising.
 
 - **Account and backed-up logs:** in CalTrack, go to **Settings → Account → Delete Account**. This deletes your account, every session, and all food and weight logs stored on CalTrack's server, and disconnects Sign in with Apple. Logs on your iPhone are kept until you delete them or the app.
 - **Everything on your iPhone:** delete the CalTrack app.
-- You can also email trav.cwelch@gmail.com to ask for your data to be deleted.
+- You can also email {% include contact-email.md %} to ask for your data to be deleted.
 
 ## Health information
 
@@ -87,4 +87,4 @@ If this policy changes, we'll update the effective date above. For significant c
 ## Contact
 
 Travis Welch
-Trav.cwelch@gmail.com
+{% include contact-email.md %}

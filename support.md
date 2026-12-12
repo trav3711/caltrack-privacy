@@ -7,7 +7,7 @@ description: Get help with CalTrack.
 
 # Support
 
-Questions, bugs or ideas? Email **[trav.cwelch@gmail.com](mailto:trav.cwelch@gmail.com)**. It helps to include your iPhone model, your iOS version and the CalTrack version (Settings → About).
+Questions, bugs or ideas? Email **{% include contact-email.md %}**. It helps to include your iPhone model, your iOS version and the CalTrack version (Settings → About).
 
 If you're testing a beta, you can also send feedback straight from the app: take a screenshot in CalTrack and tap **Share Beta Feedback**.
 
