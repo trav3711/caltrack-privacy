@@ -3,3 +3,5 @@ description: Simple calorie and weight tracking for iPhone.
 markdown: kramdown
 exclude:
   - README.md
+# Public contact address used across the site. Leave blank to show a "coming soon" note.
+contact_email: ""
